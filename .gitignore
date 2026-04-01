@@ -1,0 +1,7 @@
+.env
+ngrok.exe
+__pycache__/
+*.pyc
+*.db
+*.log
+api_watermark.txt
